@@ -18,9 +18,10 @@ In my spare time, I also enjoy learning new languages, staying active, and chall
 
 Let’s connect and build something great together!
 
-- :school: I am a `Developer` at [Proyectos DAR](https://adopteros.vercel.app/).
+- :school: I am a `Frontend Developer` at [Proyectos DAR](https://adopteros.vercel.app/) and [Primarket](https://www.linkedin.com/company/primarket/posts/?feedView=all).
+- :school: I am a `Fullstack Mobile - Web Developer` at [Key Protocol](https://github.com/KEY-protocol).
 - 🌱 I’m currently learning:
-  - Machine Learning & DevOps, Astro, Science!
+  - Prompt Engineer, Machine Learning, DevOps, Astro, Web3, Web Development, Science!
 - :technologist:  I am passionate about technology, artificial intelligence and data sciences.
 - :nerd_face: Always `learning new things`.
 - 👯 I’m looking to collaborate on open source projects.
